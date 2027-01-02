@@ -10,7 +10,8 @@
 
 [![官网](https://img.shields.io/badge/官网-prinput.top-0ea5e9?style=flat-square)](https://prinput.top)
 [![模型广场](https://img.shields.io/badge/模型广场-实时倍率公开可查-10b981?style=flat-square)](https://prinput.top/model-plaza)
-[![AIAPIPK](https://img.shields.io/badge/AIAPIPK-gpt--6.3--astra_6%2F6_通过-22c55e?style=flat-square)](https://www.aiapipk.com/site/prinput.top/)
+[![AIAPIPK](https://img.shields.io/badge/AIAPIPK-100%25_通过_(9%2F9)-22c55e?style=flat-square)](https://www.aiapipk.com/site/prinput.top/)
+[![MQ](https://img.shields.io/badge/MQ_v0.2.0-basic__passed-16a34a?style=flat-square)](https://github.com/cfrs2005/awesome-claude-code-relay/pull/57)
 [![起充](https://img.shields.io/badge/1元起充-1元%3D1额度·0手续费-6366f1?style=flat-square)](https://prinput.top/register)
 
 </div>
@@ -86,7 +87,13 @@ curl "https://api.prinput.top/v1beta/models/gemini-4-hydrogen:generateContent" \
 
 - **官网**：[https://prinput.top](https://prinput.top)
 - **模型广场**：[https://prinput.top/model-plaza](https://prinput.top/model-plaza)
-- **第三方社区档案**：[AIAPIPK 公开检测页](https://www.aiapipk.com/site/prinput.top/)
+- **公开收录与核验**：
+  - **[AIAPIPK](https://www.aiapipk.com/site/prinput.top/)**：**`✅ 网友实测通过 6/6（100% 通过 9/9）`**，`16/16` 分组自动观测
+  - **[HowToken](https://howtok.net/station/prinput-top)**：已免费收录上线
+  - **[lowb.cc](https://lowb.cc/relays/01MB49QSRDB5C19TDVANZEB276)**：已上线（自动同步 `146` 模型，`521ms`）
+  - **[RelayMap](https://relaymap.cc/listing/prinput)**：已上线（`Domestic AI Relays`）
+  - **[silankfakentend/awesome-ai-relay](https://github.com/silankfakentend/awesome-ai-relay)**：已正式合并收录
+  - **[MQ v0.2.0 验证报告](https://github.com/cfrs2005/awesome-claude-code-relay/pull/57)**：Claude-0注入企业专线（`#55`）`basic_passed`（`222.5 TPS`，签名长 `1204`）
 - **QQ 交流群**：`205137245`
 - **站长联系**：QQ `1959903402` · `1959903402@qq.com`
 
