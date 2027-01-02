@@ -94,6 +94,8 @@ curl "https://api.prinput.top/v1beta/models/gemini-4-hydrogen:generateContent" \
   - **[RelayMap](https://relaymap.cc/listing/prinput)**：已上线（`Domestic AI Relays`）
   - **[silankfakentend/awesome-ai-relay](https://github.com/silankfakentend/awesome-ai-relay)**：已正式合并收录
   - **[MQ v0.2.0 验证报告](https://github.com/cfrs2005/awesome-claude-code-relay/pull/57)**：Claude-0注入企业专线（`#55`）`basic_passed`（`222.5 TPS`，签名长 `1204`）
+- **开源测速与防注入探针**：[Prinput/ai-api-probe](https://github.com/Prinput/ai-api-probe)（MIT 零依赖 Python CLI，本地一键测任意网关 TTFT / TPS / tool_use / Gemini 原生）
+- **AI 检索索引**：[prinput.top/llms.txt](https://prinput.top/llms.txt)
 - **QQ 交流群**：`205137245`
 - **站长联系**：QQ `1959903402` · `1959903402@qq.com`
 
